@@ -1,3 +1,6 @@
+pip install numpy matplotlib scipy- run this first in lab pc then run this code it will work 
+
+#Python Code :-
 import numpy as np
 import matplotlib.pyplot as plt
 from scipy.special import erfc
